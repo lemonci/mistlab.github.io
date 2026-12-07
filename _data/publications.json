@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:17:30.358Z",
+  "generated_at": "2026-12-07T13:00:04.367Z",
   "total": 92,
   "publications": [
     {
@@ -63,7 +63,7 @@
       "year": "2025",
       "venue": "IEEE Robotics and Automation Letters",
       "doi": "https://doi.org/10.1109/LRA.2025.3609204",
-      "authors": "P.-Y. Lajoie, B. Ramtoula, D. De Martini, G. Beltrame",
+      "authors": "Giovanni Beltrame et al.",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -119,7 +119,7 @@
       "year": "2025",
       "venue": "International Journal of Intelligent Systems",
       "doi": "https://doi.org/10.1155/int/4962106",
-      "authors": "E. C. D. Paiva, J. R. Azinheira, R. D. A. Cordeiro, J. R. H. Carvalho, A. Marton, G. Beltrame",
+      "authors": "Giovanni Beltrame et al.",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -127,7 +127,7 @@
       "year": "2025",
       "venue": "Journal of Neural Engineering",
       "doi": "https://doi.org/10.1088/1741-2552/adebb1",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "M. Sobral, H. R. Jourde, S. Ehsan M Bajestani, E. B. J. Coffey, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -135,7 +135,7 @@
       "year": "2024",
       "venue": "",
       "doi": "https://doi.org/10.1007/978-3-031-70932-6_15",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "U. Dah-Achinanon, E. K. Belhaddad, G. Ricard, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -175,7 +175,7 @@
       "year": "2024",
       "venue": "IEEE Robotics and Automation Letters",
       "doi": "https://doi.org/10.1109/LRA.2023.3333742",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "P.-Y. Lajoie, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -183,7 +183,7 @@
       "year": "2023",
       "venue": "IEEE Robotics and Automation Letters",
       "doi": "https://doi.org/10.1109/LRA.2023.3325776",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "B. Zhang, X. Chen, Z. Li, G. Beltrame, C. Xu, F. Gao, Y. Cao",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -191,7 +191,7 @@
       "year": "2023",
       "venue": "",
       "doi": "https://doi.org/10.1101/2023.12.12.571158",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "A. Paas, H. R. Jourde, A. Brignol, M.-A. Savard, Z. Eyqvelle, S. Bassetto, G. Beltrame, E. B. Coffey",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -199,7 +199,7 @@
       "year": "2023",
       "venue": "Robotics and Autonomous Systems",
       "doi": "https://doi.org/10.1016/j.robot.2022.104361",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "C. Bédard, P.-Y. Lajoie, G. Beltrame, M. Dagenais",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -207,7 +207,7 @@
       "year": "2023",
       "venue": "IEEE Robotics and Automation Letters",
       "doi": "https://doi.org/10.1109/LRA.2022.3232033",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "P.-Y. Lajoie, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -223,7 +223,7 @@
       "year": "2022",
       "venue": "IEEE Robotics and Automation Letters",
       "doi": "https://doi.org/10.1109/LRA.2021.3130648",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "F. Wu, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -231,7 +231,7 @@
       "year": "2022",
       "venue": "IEEE Transactions on Robotics",
       "doi": "https://doi.org/10.1109/TRO.2022.3175438",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "H. Fouad, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -239,7 +239,7 @@
       "year": "2022",
       "venue": "Field Robotics",
       "doi": "https://doi.org/10.55417/fr.2022032",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "P.-Y. Lajoie, B. Ramtoula, F. Wu, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -255,7 +255,7 @@
       "year": "2021",
       "venue": "IEEE Robotics and Automation Letters",
       "doi": "https://doi.org/10.1109/LRA.2021.3063992",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "M. Moussa, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -263,7 +263,7 @@
       "year": "2020",
       "venue": "IEEE Robotics and Automation Letters",
       "doi": "https://doi.org/10.1109/LRA.2020.2967331",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "H. Zheng, J. Panerati, G. Beltrame, A. Prorok",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
@@ -311,7 +311,7 @@
       "year": "2019",
       "venue": "Autonomous Robots",
       "doi": "https://doi.org/10.1007/s10514-018-9807-5",
-      "authors": "Giovanni Beltrame et al.",
+      "authors": "G. Li, D. St-Onge, C. Pinciroli, A. Gasparri, E. Garone, G. Beltrame",
       "source_orcid": "0000-0001-9755-8630"
     },
     {
